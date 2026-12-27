@@ -1,0 +1,24 @@
+[
+  {
+    "id": "fbaa701c-c703-4fb7-bc2c-fbcc63b3be55",
+    "name": "hasnain",
+    "email": "hasnainchohen@gmail.com",
+    "phone": "",
+    "message": "hi",
+    "createdAt": "2026-12-27T19:31:27.079Z",
+    "updatedAt": "2026-12-27T19:32:36.555Z",
+    "isRead": false,
+    "emailStatus": "Saved; email delivery needs attention"
+  },
+  {
+    "id": "b2fc18e9-c046-49dc-9232-b64dff64568c",
+    "name": "hasnain",
+    "email": "hasnainchohen@gmail.com",
+    "phone": "03236352450",
+    "message": "hi",
+    "createdAt": "2026-12-27T19:31:26.869Z",
+    "updatedAt": "2026-12-27T19:31:39.857Z",
+    "isRead": false,
+    "emailStatus": "Notification processed"
+  }
+]

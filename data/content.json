@@ -1,0 +1,119 @@
+{
+  "profile": {
+    "name": "Muhammad Hasnain Maqsood",
+    "role": "BS Software Engineering | AI & Machine Learning",
+    "tagline": "Building practical software, AI-powered applications and intelligent systems with Python and modern web technologies.",
+    "bio": "Software Engineering student at Thal University Bhakkar, interested in AI and machine learning, backend development, web applications and problem solving. I enjoy turning practical ideas into useful software.",
+    "location": "Bhakkar, Punjab, Pakistan",
+    "email": "hasnainchohane@gmail.com",
+    "availability": "Open to Freelance & Full-Time Opportunities",
+    "photo": "/uploads/1798400368834-e9c96073ff.jpeg",
+    "website": "",
+    "github": "https://github.com/HasnainChohane/",
+    "linkedin": "https://www.linkedin.com/in/hasnainmaqsood/",
+    "youtube": "https://www.youtube.com/@theaibuildercode",
+    "instagram": "",
+    "facebook": "",
+    "x": "",
+    "phone": "03236352450"
+  },
+  "skills": [
+    "Python",
+    "C++",
+    "JavaScript",
+    "SQL",
+    "OOP",
+    "Data Structures & Algorithms",
+    "HTML & CSS",
+    "React Native",
+    "Streamlit",
+    "NumPy",
+    "Machine Learning",
+    "WordPress",
+    "Git"
+  ],
+  "experience": [
+    {
+      "id": "exp-wordpress",
+      "role": "WordPress Developer",
+      "company": "Mani's Soft, Bhakkar",
+      "period": "Approximately 1 year",
+      "description": "Worked on WordPress website development and maintenance."
+    },
+    {
+      "id": "exp-seo",
+      "role": "WordPress SEO (Part-time)",
+      "company": "Ecomoxygen",
+      "period": "Part-time",
+      "description": "Worked on WordPress SEO tasks and website optimisation."
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-bsse",
+      "degree": "BS Software Engineering — 5th Semester",
+      "institution": "Thal University Bhakkar",
+      "period": "Current",
+      "details": "CGPA: 3.52 / 4.00"
+    }
+  ],
+  "certificates": [],
+  "socialPosts": [
+    {
+      "id": "post-1798396392397-xkew9e",
+      "title": "python course",
+      "text": "its ai python leacture",
+      "url": "https://youtu.be/XtR-cgu4EUE?si=ttKqe42WE1Lr5yxv",
+      "image": "/uploads/1798396392378-8a30b6c8d4.jpeg",
+      "date": "2026-12-27"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-resume",
+      "title": "AI Resume Analyzer",
+      "description": "A Streamlit application that analyses resumes, extracts information from PDF files and provides AI-assisted feedback using Python and Groq.",
+      "tags": [
+        "Python",
+        "Streamlit",
+        "Groq AI",
+        "PyMuPDF"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/HasnainChohane/",
+      "image": "",
+      "featured": true
+    },
+    {
+      "id": "proj-teacher",
+      "title": "AI-Powered Teacher Management System",
+      "description": "A teacher-focused application with RAG-assisted quiz and exam generation from course notes, rubric-based assignment evaluation, attendance and class management.",
+      "tags": [
+        "Python",
+        "Streamlit",
+        "LangChain",
+        "RAG",
+        "Pydantic"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/HasnainChohane/",
+      "image": "",
+      "featured": true
+    },
+    {
+      "id": "proj-har",
+      "title": "Human Activity Recognition",
+      "description": "A machine-learning project using smartphone accelerometer and gyroscope measurements to classify six human activities with a Random Forest model.",
+      "tags": [
+        "Python",
+        "Machine Learning",
+        "Random Forest",
+        "UCI HAR"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/HasnainChohane/",
+      "image": "",
+      "featured": false
+    }
+  ]
+}
